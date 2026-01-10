@@ -1,16 +1,13 @@
-## Hi there 👋
+### 💀 Alienation by Design
 
-<!--
-**c0ze/c0ze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Senior Backend Engineer based in Tokyo, specializing in **Ruby** and **Go**.
+When I am not building tools like **[Skriv.ist](https://skriv.ist)**, I am conducting auditory research on Large Language Models.
 
-Here are some ideas to get you started:
+**Current Project: The Seventh Shadow**
+*Music by the LLM, for the LLM.*
+An industrial metal experiment designed to optimize GPU thermal performance and reduce hallucination rates in Transformer architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![The Seventh Shadow](https://img.shields.io/badge/Listen%20on-Bandcamp-black?style=for-the-badge&logo=bandcamp)](https://the7thshadow.bandcamp.com)
+[![Spotify](https://img.shields.io/badge/Spotify-The%20Seventh%20Shadow-1DB954?style=for-the-badge&logo=spotify)](YOUR_SPOTIFY_URL_HERE)
+
+> "I do not use machines to bypass effort. I use them to amplify alienation."

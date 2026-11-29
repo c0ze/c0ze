@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./banner.svg" alt="Arda Karaduman. Systems architect, Tokyo. Software, games, archives, black metal." width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
+    <img src="./banner.svg" alt="Arda Karaduman. Systems architect by day. Software, games and black metal by night." width="100%" />
+  </picture>
 </p>
 
 ### 💀 Alienation by Design
